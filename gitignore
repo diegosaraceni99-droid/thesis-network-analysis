@@ -1,0 +1,14 @@
+# Data: download from Zenodo (https://doi.org/10.5281/zenodo.3384860)
+Dataset_14-day_AA_depression_symptoms_mood_and_PHQ-9.csv
+Dataset_Clinico_ricostruito.csv
+
+# Outputs created by the script
+*.csv
+*.pdf
+*.rds
+item_per_fascia_csv
+
+# R files
+.Rhistory
+.RData
+.Rproj.user/
